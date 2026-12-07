@@ -1,4 +1,4 @@
-# CareerAI — AI-Powered Career Guidance System
+# Saarthi - CareerAI — AI-Powered Career Guidance System
 
 An AI-driven career guidance platform built for engineering students: a conversational
 assessment, a trained machine-learning model predicting the top-3 best-fit careers out of 31
